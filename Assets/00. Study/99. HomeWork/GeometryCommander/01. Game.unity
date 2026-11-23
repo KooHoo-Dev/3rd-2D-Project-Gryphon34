@@ -825,7 +825,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Geometry.SpawnManager
   spawnCount: 3
   defaultPos: {fileID: 2059477852}
-  gap: 2.3
+  gap: 2.5
   spawnList:
   - {fileID: 7100632272512892128, guid: b585ea6fee4ec25468b0760a3459f445, type: 3}
   - {fileID: 8905176315231206617, guid: 11d866ae8c81ad14cb35181331a5e4e8, type: 3}
@@ -1414,14 +1414,14 @@ MonoBehaviour:
   <currentCost>k__BackingField: 50
   <maxSupply>k__BackingField: 20
   <currentSupply>k__BackingField: 0
-  TriangleCost: 12
-  CircleCost: 15
-  SquareCost: 22
-  SupportCost: 30
+  TriangleCost: 8
+  CircleCost: 10
+  SquareCost: 18
+  SupportCost: 25
   TriangleSupply: 4
   CircleSupply: 6
   SquareSupply: 8
-  costPerSecond: 1
+  costPerSecond: 2
 --- !u!4 &234987955
 Transform:
   m_ObjectHideFlags: 0
@@ -6627,7 +6627,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Geometry.GameManager
   playerBase: {fileID: 1950823721}
-  goalTime: 60
+  goalTime: 180
   commandSystem: {fileID: 1390242984}
   spawnManager: {fileID: 175524832}
   playerManager: {fileID: 234987954}
